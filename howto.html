@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>How to Identify a C-17</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>How to Identify a C-17 Globemaster III</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact Me</a>
+        <a href="multimedia.html">Multimedia</a>
+        <a href="howto.html">How-To</a>
+    </nav>
+
+    <main>
+
+        <h2>Identifying the C-17</h2>
+
+        <p>
+            The C-17 Globemaster III has several unique
+            characteristics that make it easy to identify.
+            Follow the steps below to distinguish it
+            from other military transport aircraft.
+        </p>
+
+        <h3>Step 1: Identify the Engines</h3>
+
+        <p>
+            Look for four large turbofan engines mounted
+            underneath the wings.
+        </p>
+
+        <h3>Step 2: Look at the Wings</h3>
+
+        <p>
+            The C-17 features high-mounted swept wings
+            with upward-facing winglets at the tips.
+        </p>
+
+        <figure>
+            <img src="c17.jpg"
+                 alt="C-17 aircraft with four engines and winglets">
+            <figcaption>
+                C-17 engine and wing configuration.
+            </figcaption>
+        </figure>
+
+        <h3>Step 3: Identify the Tail</h3>
+
+        <p>
+            The C-17 has a large T-shaped tail, with
+            the horizontal stabilizer positioned at
+            the top of the vertical stabilizer.
+        </p>
+
+        <h3>Step 4: Look for the Cargo Ramp</h3>
+
+        <p>
+            The aircraft has a large rear cargo ramp
+            used to load and unload personnel,
+            vehicles, and equipment.
+        </p>
+
+        <figure>
+            <img src="c17cargo.jpg"
+                 alt="Rear cargo ramp of a C-17 aircraft">
+            <figcaption>
+                The rear cargo loading area.
+            </figcaption>
+        </figure>
+
+        <h2>C-17 Instructional Video</h2>
+
+        <video controls preload="metadata"
+               aria-label="C-17 aircraft identification video">
+            <source src="c17video.mp4" type="video/mp4">
+            <track src="captions.vtt" kind="captions"
+                   srclang="en" label="English">
+            Your browser does not support HTML video.
+        </video>
+
+        <h2>Ask the C-17 AI Chatbot</h2>
+
+        <p>
+            Have a question about the C-17?
+            Enter your question below.
+        </p>
+
+        <label for="apiKey">Gemini API Key:</label>
+        <input type="password" id="apiKey"
+               placeholder="Enter your API key">
+
+        <div id="chatWindow" role="log" aria-live="polite">
+            <p>AI: How can I help you learn about the C-17?</p>
+        </div>
+
+        <label for="userMessage">Your Question:</label>
+        <input type="text" id="userMessage"
+               placeholder="Ask a question about the C-17">
+
+        <button type="button" id="sendButton"
+                onclick="sendMessage()">
+            Send Message
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Created by Drew | C-17 Personal Website</p>
+        <a href="index.html">Return to Homepage</a>
+    </footer>
+
+    <script src="chatbot.js"></script>
+
+</body>
+</html>
