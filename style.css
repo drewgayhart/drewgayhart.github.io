@@ -1,0 +1,183 @@
+
+/* General page styling */
+body {
+    background-color: #e9edf2;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Header styling */
+header {
+    background-color: #142b4a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation layout */
+nav {
+    background-color: #243e60;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+}
+
+/* Navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px;
+}
+
+/* Hover and keyboard focus effects */
+nav a:hover,
+nav a:focus-visible {
+    background-color: #42658c;
+    border-radius: 5px;
+}
+
+/* Main content area */
+main {
+    background-color: white;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+/* Headings */
+h2, h3 {
+    color: #142b4a;
+}
+
+h2 {
+    border-bottom: 2px solid #243e60;
+    padding-bottom: 8px;
+}
+
+/* Responsive multimedia */
+img, video, iframe, audio {
+    max-width: 100%;
+}
+
+img, video {
+    height: auto;
+    border-radius: 6px;
+}
+
+iframe {
+    width: 560px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+/* Image captions */
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figcaption {
+    color: #555555;
+    font-style: italic;
+    font-size: 14px;
+}
+
+/* Form grouping */
+fieldset {
+    border: 1px solid #aaaaaa;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #142b4a;
+    font-weight: bold;
+}
+
+/* Form input styling */
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    padding: 10px;
+    margin: 5px 0 15px;
+    border: 1px solid #888888;
+    border-radius: 4px;
+    max-width: 100%;
+    box-sizing: border-box;
+    font: inherit;
+}
+
+/* Button styling */
+button,
+input[type="submit"],
+input[type="reset"] {
+    background-color: #243e60;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #42658c;
+}
+
+/* Chatbot styling */
+#chatWindow {
+    background-color: #f1f4f8;
+    border: 1px solid #aaaaaa;
+    border-radius: 6px;
+    height: 250px;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+#userMessage,
+#apiKey {
+    display: block;
+    width: 100%;
+}
+
+/* Footer styling */
+footer {
+    background-color: #142b4a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 600px) {
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    header {
+        padding: 15px;
+    }
+}
